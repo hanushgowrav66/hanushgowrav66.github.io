@@ -6,11 +6,11 @@ html{scroll-behavior:smooth}
 body{margin:0;font:16px/1.8 Lato,sans-serif;color:#555;background:#fff}
 a{color:#127780;text-decoration:none}
 h1,h2{font-family:Italiana,serif;font-weight:400;margin:0;line-height:1.2}
-.hero{position:relative;height:100vh;height:100svh;min-height:480px;display:flex;flex-direction:column;align-items:center;color:#fff;text-align:center;background:linear-gradient(rgba(0,0,0,.45),rgba(0,0,0,.1) 55%,rgba(0,0,0,.45)),url(imgs/cover.jpg) center/cover}
+.hero{position:relative;height:100vh;height:100svh;min-height:480px;display:flex;flex-direction:column;align-items:center;color:#fff;text-align:center;background:linear-gradient(rgba(0,0,0,.45),rgba(0,0,0,.1) 55%,rgba(0,0,0,.45)),url(imgs/cover.jpg) 50% 12%/cover}
 .hero nav{width:100%;max-width:1140px;display:flex;justify-content:space-between;align-items:center;padding:22px 16px}
 .hero nav a{color:#fff;margin-left:26px}
 .hero nav .brand{margin:0;font:34px/1 Italiana,serif;border-bottom:2px solid #2dd4bf;padding-bottom:4px}
-.hero h1{font-size:clamp(40px,8vw,104px);letter-spacing:.04em;text-transform:uppercase;padding:6vh 16px 0;text-shadow:0 2px 20px rgba(0,0,0,.4)}
+.hero h1{font-size:clamp(40px,7vw,92px);letter-spacing:.04em;text-transform:uppercase;padding:2vh 16px 0;text-shadow:0 2px 20px rgba(0,0,0,.4)}
 .hero p{font:italic 400 clamp(18px,3vw,30px) GalleryItalic,Georgia,serif;margin:10px 16px;text-shadow:0 1px 10px rgba(0,0,0,.5)}
 .hero .down{position:absolute;bottom:24px;width:46px;height:46px;border:1px solid #fff;border-radius:50%;color:#fff;font-size:22px;line-height:42px;background:rgba(0,0,0,.3)}
 section{max-width:1140px;margin:0 auto;padding:80px 16px 0}
@@ -31,5 +31,6 @@ dialog [data-step="0"]{top:16px;right:16px}
 dialog [data-step="-1"]{left:12px;top:calc(50% - 23px)}
 dialog [data-step="1"]{right:12px;top:calc(50% - 23px)}
 @media(max-width:900px){.grid{columns:2}}
-@media(max-width:600px){.grid{columns:1}.hero nav a{margin-left:14px;font-size:14px}}
+@media(max-width:600px){.hero{background-position:40% 0}.grid{columns:1}.hero nav a{margin-left:14px;font-size:14px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.grid img{transition:none}}
+@media(min-aspect-ratio:6/5){.hero{background-position:50% 22%!important}.hero .down{right:32px}.hero h1{padding-top:0;margin-top:-1vh}.hero p{margin-top:0}}
