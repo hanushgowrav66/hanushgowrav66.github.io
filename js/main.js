@@ -1,4 +1,4 @@
- AOS.init({
+AOS.init({
  	duration: 800,
  	easing: 'slide'
  });
@@ -442,11 +442,9 @@ $(function() {
 
 // typing effect
 const titles = [
-    "Software Engineer",
-    "Frontend Developer",
-    "Fullstack Developer",
-    "Machine Learning Engineer",
-    "Data Scientist"
+    "Team Lead",
+    "Full Stack Engineer",
+    "Identity and Access Engineer"
 ];
 
 let index = 0; // To track the current title in the list
